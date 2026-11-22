@@ -25,3 +25,5 @@ print("ยอดชำระรวม;", m1.total_paid(), "บาท")
 print("ยอดชำระรวม;", m2.total_paid(), "บาท")
 print("ยอดชำระรวม;", m3.total_paid(), "บาท")
 print("ยอดชำระรวม;", m4.total_paid(), "บาท")
+for m in [m1, m2, m3, m4]:
+    print(f"ชื่อสมาชิก: {m.name}, ยอดชำระรวม: {m.total_paid()} บาท, เสี่ยงเลิกใช้บริการ: {m.is_at_risk()}")
