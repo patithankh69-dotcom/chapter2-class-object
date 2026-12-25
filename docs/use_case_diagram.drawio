@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net" modified="2026-12-25T13:11:06Z" agent="Copilot" version="24.7.17" type="device">
+  <diagram id="pianoclass-use-cases" name="PianoClass Use Cases">
+    <mxGraphModel dx="1100" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="นักเรียน" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="260" width="40" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="ครู" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="260" width="40" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="ผู้จัดการ" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="540" width="40" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="ระบบสอนเปียโนออนไลน์ PianoClass" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="40" width="850" height="700" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="UC1 สมัครสมาชิก" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="100" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="11" value="UC2 จองคลาสเรียน" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="200" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" value="UC3 ยกเลิกคลาสเรียน" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="300" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" value="UC4 อัปโหลดคลิปฝึกซ้อม" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="400" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" value="UC5 ยืนยันการจอง" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="100" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="15" value="UC6 มอบหมายแบบฝึกหัด" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="200" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="16" value="UC7 ตรวจคลิปและให้คะแนน" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="300" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="17" value="UC8 บันทึกเนื้อหาและส่งลิงก์ห้องเรียน" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="735" y="400" width="220" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="18" value="UC9 ดูรายงานการสอน" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="540" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="20" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="2" target="10"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="21" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="2" target="11"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="22" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="2" target="12"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="23" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="2" target="13"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="24" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="3" target="14"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="25" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="3" target="15"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="26" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="3" target="16"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="27" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="3" target="17"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="28" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="4" target="18"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
