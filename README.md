@@ -13,9 +13,9 @@ Repo นี้รวบรวมเอกสารการวิเคราะ
 
 | สมาชิก | ส่วนที่รับผิดชอบ |
 |---|---|
-| กิตติมา | ทำ Problem Statement |
-| รัฐภูมิ | ทำ Actors และ Use Cases |
-| ปฏิธาน | ออกแบบ Use Case Diagram |
+|  กิตติมา | ทำ Problem Statement |
+|  รัฐภูมิ | ทำ Actors และ Use Cases |
+|  ปฏิธาน | ออกแบบ Use Case Diagram |
 
 ## เอกสารใน docs/
 
